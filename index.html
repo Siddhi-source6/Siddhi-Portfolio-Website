@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Your Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <h1>Create Your Portfolio</h1>
+    <p>Fill out your details, preview in real time, and generate your own professional card.</p>
+  </header>
+
+  <main class="grid-container">
+    <!-- Input Form -->
+    <section class="card form-section">
+      <h2>Enter Your Details</h2>
+      <form action="https://formspree.io/f/xldwoerw" method="POST" class="form-container" id="infoForm">
+        <input type="text" name="name" id="nameInput" placeholder="Full Name" required />
+        <input type="text" name="role" id="roleInput" placeholder="Your Role / Profession" required />
+        <textarea name="bio" id="bioInput" placeholder="Short bio about you" required></textarea>
+        <input type="text" name="skills" id="skillsInput" placeholder="Skills (comma separated)" />
+        <textarea name="projects" id="projectsInput" placeholder="Projects (comma separated)"></textarea>
+        <input type="email" name="email" id="emailInput" placeholder="Your Email" required />
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </section>
+
+    <!-- Live Preview -->
+    <section class="card preview-section">
+      <h2>Live Preview</h2>
+      <div class="preview-card">
+        <h3 id="previewName">Your Name</h3>
+        <p class="role" id="previewRole">Your Role</p>
+        <p class="bio" id="previewBio">Your bio will appear here in real-time as you type.</p>
+        <p><strong>Skills:</strong> <span id="previewSkills">---</span></p>
+        <p><strong>Projects:</strong> <span id="previewProjects">---</span></p>
+        <p><strong>Email:</strong> <span id="previewEmail">---</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with VS | Modern Portfolio Generator</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
